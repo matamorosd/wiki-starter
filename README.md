@@ -123,6 +123,7 @@ Cosas que puedes decirle a Claude tal cual:
 | "decidí arrendar en vez de comprar, porque…" | Lo anota en las decisiones del proyecto, con fecha |
 | "promueve la nota X del inbox" | La ordena y la lleva a su lugar |
 | "hagamos la revisión semanal" | Repasa contigo los proyectos y actualiza **Ahora** |
+| "¿qué packs hay?" / "activa el pack bd" | Te muestra o instala un pack de agentes y skills para tu trabajo (ver `catalogo/`) |
 
 **Un buen ritmo:**
 

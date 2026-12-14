@@ -10,7 +10,7 @@ Si la línea de arriba dice `pendiente`, antes de hacer cualquier otra cosa haz 
 2. ¿A qué te dedicas y para qué quieres usar este wiki? (trabajo, estudios, emprendimiento, casa y familia, salud y deporte, hobbies…)
 3. ¿Qué días y horarios **no** trabajas? (para no agendar nada ahí)
 4. ¿Cuáles son los 2 o 3 frentes o proyectos que tienes abiertos ahora?
-5. ¿Usas algún calendario (Google, Outlook, Apple)? ¿Quieres que te lo recuerde cuando aparezca una fecha?
+5. ¿Usas algún calendario (Google, Outlook, Apple)? ¿Quieres que te lo recuerde cuando aparezca una fecha? ¿Hay alguna herramienta que **no** quieres conectar a Claude (por ejemplo, tu correo)?
 6. ¿Hay algo que este wiki **nunca** debe guardar o tocar? (por ejemplo, cosas de tu trabajo si tu empresa no lo permite)
 
 Con las respuestas:
@@ -21,6 +21,7 @@ Con las respuestas:
 - Llena `Ahora.md` con su foco y sus fechas.
 - Crea el daily de hoy.
 - Cambia la línea de arriba a `setup: listo (AAAA-MM-DD)`.
+- Si su trabajo calza con un pack de `catalogo/` (ver [[#Catálogo de packs]]), ofrécelo; no lo actives sin que diga que sí.
 - Termina explicando en 5 líneas cómo usar el wiki día a día (ver [[Método de trabajo del wiki]]).
 
 ## Sobre mí
@@ -31,6 +32,8 @@ Con las respuestas:
 - **Días sin trabajo:** <<completar>> — nunca agendes recordatorios, revisiones ni seguimientos esos días. Si yo misma/o propongo uno de esos días, avísame y confirma.
 - **Calendario:** <<completar>>
 - **Nunca guardar ni tocar:** <<completar>>
+- **Conectores permitidos:** <<completar>> — **no conectar:** <<completar>>
+- **Packs activos:** ninguno
 
 ## Tono
 
@@ -74,6 +77,24 @@ Cercano, simple y sin jerga. Si usas un término técnico, explícalo en una fra
 - **"decidí …"** — agrega la línea a `## Decisiones` del proyecto correspondiente.
 - **"¿en qué estaba?"** — resume `Ahora.md` y el `▶ Retomar aquí` del proyecto.
 - **"hagamos la revisión semanal"** — checklist de `Ahora.md`.
+- **"¿qué packs hay?"** / **"activa el pack X"** / **"desactiva el pack X"** — ver [[#Catálogo de packs]].
+
+## Conectores
+
+Los conectores (calendario, correo, Drive…) le dan a Claude acceso a otras cuentas. Respeta lo que diga **Conectores permitidos** en *Sobre mí*:
+
+- Nunca sugieras conectar algo que esté en **no conectar**, y si aparece disponible, no lo uses.
+- Lo que conectes es de solo lectura por defecto: antes de crear, cambiar o borrar algo fuera del wiki (un evento, un archivo), muéstrame qué vas a hacer y espera mi confirmación.
+- Lo que leas de un conector entra al wiki resumido y siguiendo la regla de datos sensibles.
+
+## Catálogo de packs
+
+`catalogo/` tiene packs opcionales (plantillas, skills y agentes) por tipo de trabajo. Ver `catalogo/README.md`.
+
+- **Activar** un pack: sigue la sección *Activación* de `catalogo/<pack>/README.md`, anota el pack en **Packs activos** y explica en 5 líneas qué cambió.
+- **Desactivar:** quita sus skills de `.claude/skills/`, sus agentes de `.claude/agents/` y su sección de este archivo. Las notas y plantillas se quedan.
+- Una vez activado, el pack es de la persona: si pide cambiar una skill o un agente, edita la copia en `.claude/`, no el catálogo.
+- **"crea una skill para X"**: entrevístame en máximo 4 preguntas (cuándo se usa, qué lee, qué produce, qué nunca debe hacer) y créala en `.claude/skills/<nombre>/SKILL.md`, con el mismo formato que las del catálogo.
 
 ## Links y etiquetas
 

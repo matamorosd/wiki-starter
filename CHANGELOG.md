@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-14 — v1.1
+
+- `catalogo/`: packs opcionales de plantillas, skills y agentes que se activan con "activa el pack X".
+- Pack `bd` (Business Development): plantillas de cuenta, reunión con cliente y propuesta; skills preparar-reunion, post-reunion, nueva-cuenta, seguimientos y pipeline; agentes brief-del-dia, investigar-cuenta y revision-pipeline. Google Calendar sí (solo lectura por defecto); correo no.
+- `CLAUDE.md`: secciones **Conectores** y **Catálogo de packs**, frase "crea una skill para X", la entrevista inicial pregunta qué no conectar.
+
 ## 2026-11-20 — v1
 
 - Estructura base: `Ahora.md`, `index.md`, `inbox/`, `daily/`, `projects/`, `evergreen/`, `meetings/`, `attachments/`, `templates/`.
