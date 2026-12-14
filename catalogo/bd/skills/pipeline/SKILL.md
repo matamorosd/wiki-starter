@@ -11,3 +11,5 @@ description: 'Muestra todas las cuentas activas agrupadas por etapa, con su pró
 5. Sin montos: el pipeline del wiki es de etapas y pasos, no de dinero.
 
 Si la persona lo pide, ofrece copiar la tabla al bloque **Pipeline** de `Ahora.md`.
+
+**Modo estricto** (ver `CLAUDE.md`): igual, con las cuentas por su nombre en clave.

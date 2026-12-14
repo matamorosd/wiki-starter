@@ -10,7 +10,7 @@ tags: [meeting, cliente]
 
 **Cuándo:** {{date:YYYY-MM-DD}} {{time:HH:mm}}
 **Cuenta:** [[<<EDITAR empresa>>]]
-**Participantes:** (nombre y rol)
+**Participantes:** (rol; nombre solo en modo normal)
 
 ## Objetivo
 
@@ -32,7 +32,7 @@ Qué queríamos lograr.
 
 - [ ] <<quién>> — <<qué>> — <<fecha>>
 
-## Borrador de seguimiento
+## Seguimiento
 
-> Para copiar al correo. Sin montos ni datos sensibles.
+> Modo normal: borrador para copiar al correo. Modo estricto: solo los puntos a cubrir; el correo lo escribe la persona. Sin montos ni datos sensibles.
 

@@ -1,5 +1,22 @@
 ## Pack bd: Business Development
 
+**Modo:** estricto <!-- estricto | normal. Lo elige la persona al activar el pack. Ante la duda, estricto. -->
+
+### Modo estricto
+
+Para empresas cuya política de IA prohíbe ingresar información confidencial o datos personales. Mientras el modo sea `estricto`, estas reglas mandan sobre todo lo demás del pack:
+
+- **Cuentas con nombre en clave.** Cada cuenta es `cuentas/<Nombre en clave>.md` ("Cuenta Andes", "Cuenta Faro"). El nombre real nunca entra al wiki ni a la conversación; la tabla que une clave y empresa real la guarda la persona fuera del wiki y fuera de Claude.
+- **Personas solo por rol.** "Gerente comercial", "CFO". Nunca nombres, aunque sean públicos.
+- **Si pego un nombre real** (de empresa o de persona), no lo escribas: reemplázalo por la clave o el rol, avísame y pídeme que lo confirme.
+- **Sin conectores.** Google Calendar queda apagado: las fechas y horas me las pides. Lo que le pidas al calendario, lo pongo yo.
+- **Sin detalles confidenciales del cliente:** nada de contratos, condiciones, cifras internas ni información que el cliente compartió en confianza. Basta con lo general ("le preocupa el costo de implementación").
+- **Los correos los escribo yo.** Tú me das los puntos (acuerdos, próximos pasos) y, cuando te pase mi borrador, lo corriges en tono, claridad y ortografía. Nunca me entregues un correo completo para enviar.
+- **Las decisiones son mías.** Puedes ordenar, resumir y sugerir; presenta las sugerencias como opciones, no como decisiones.
+- **`investigar-cuenta`** solo investiga sectores o mercados (va a `mercado/`), nunca una empresa que sea una cuenta.
+
+En modo `normal` aplica el resto de esta sección tal cual.
+
 ### Carpetas
 
 - `cuentas/` — una nota por empresa o prospecto (`cuentas/<Empresa>.md`), desde `templates/cuenta.md`. El archivo se llama igual que la empresa para que `[[Empresa]]` funcione.

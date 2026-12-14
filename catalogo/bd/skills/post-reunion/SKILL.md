@@ -15,3 +15,5 @@ description: 'Después de una reunión: convierte apuntes o transcripción pegad
 5. **Borrador de seguimiento:** escríbelo en la nota de la reunión y muéstralo en el chat, listo para copiar al correo. Breve, en el tono de la persona, con los acuerdos y próximos pasos. Sin montos.
 6. Fechas comprometidas: lístalas para el calendario. Crea eventos solo si la persona lo confirma, y nunca en sus días sin trabajo.
 7. Agrega una línea en *Hecho hoy* del daily.
+
+**Modo estricto** (ver `CLAUDE.md`): en el paso 2, cambia nombres reales por la clave o el rol y quita detalles confidenciales del cliente. En el paso 5 no escribas el correo: entrega los puntos a cubrir y ofrece corregir el borrador que escriba la persona. En el paso 6 solo lista las fechas.

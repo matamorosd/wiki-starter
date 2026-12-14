@@ -14,3 +14,5 @@ description: 'Lista lo que hay que mover: cuentas sin contacto hace tiempo y pr√
 5. Ofrece redactar los correos de seguimiento de los vencidos (para copiar al correo) y actualizar **Seguimientos pendientes** en `Ahora.md`.
 
 No propongas fechas nuevas en los d√≠as sin trabajo de la persona.
+
+**Modo estricto** (ver `CLAUDE.md`): en el paso 5 no redactes correos; entrega los puntos de cada seguimiento.

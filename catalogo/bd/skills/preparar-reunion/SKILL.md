@@ -17,3 +17,5 @@ description: 'Brief antes de una reunión con un cliente o prospecto: lee el cal
 5. Ofrece crear desde ya la nota de la reunión desde `templates/reunion-cliente.md`, con objetivo y participantes llenos.
 
 No copies descripciones completas del evento ni correos de los invitados. Nunca uses un conector de correo.
+
+**Modo estricto** (ver `CLAUDE.md`): no uses el calendario; pide fecha, hora y roles de quienes van. Trabaja solo con la cuenta por su nombre en clave.

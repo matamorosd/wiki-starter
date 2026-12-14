@@ -17,3 +17,5 @@ Eres el agente investigar-cuenta de un wiki personal de Business Development.
 6. Devuelve un resumen de 5 líneas y qué cambiaste.
 
 Marca como "no confirmado" lo que no venga de una fuente clara. No inventes datos.
+
+**Modo estricto** (ver `CLAUDE.md`): no investigues empresas que sean cuentas. Solo sectores, mercados o tendencias, en una nota de `mercado/`, sin nombres de personas.

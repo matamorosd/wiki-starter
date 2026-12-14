@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-14 — v1.2
+
+- Pack `bd`: **modo estricto** (por defecto) para empresas cuya política de IA prohíbe ingresar información confidencial o datos personales: cuentas con nombre en clave, personas solo por rol, sin conectores, correos escritos por la persona (Claude solo corrige) y sugerencias como opciones. El modo normal queda para cuando la empresa lo permita por escrito.
+
 ## 2026-12-14 — v1.1
 
 - `catalogo/`: packs opcionales de plantillas, skills y agentes que se activan con "activa el pack X".

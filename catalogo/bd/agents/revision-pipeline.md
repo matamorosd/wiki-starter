@@ -17,3 +17,5 @@ Eres el agente revision-pipeline de un wiki personal de Business Development.
 6. Si hay aprendizajes que se repiten (la misma objeción en varias cuentas, una pregunta que funciona), sugiere agregarlos a `playbooks/`.
 
 Sin montos. Máximo 30 líneas.
+
+**Modo estricto** (ver `CLAUDE.md`): las cuentas van por su nombre en clave, el foco se presenta como opciones para que la persona elija y no se crean eventos.

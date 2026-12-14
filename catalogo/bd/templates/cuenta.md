@@ -8,7 +8,7 @@ tags: [cuenta]
 aliases: []
 ---
 
-# <<EDITAR nombre de la empresa>>
+# <<EDITAR nombre de la empresa (o nombre en clave en modo estricto)>>
 
 > Una frase: qué hace la empresa y por qué nos interesa.
 
@@ -25,9 +25,9 @@ aliases: []
 
 ## Personas
 
-Solo nombre, rol y qué le importa. Sin correos ni teléfonos.
+Sin correos ni teléfonos. En modo estricto, solo el rol (deja la columna Nombre vacía).
 
-| Nombre | Rol | Qué le importa | Nota |
+| Rol | Nombre | Qué le importa | Nota |
 | --- | --- | --- | --- |
 |  |  |  |  |
 

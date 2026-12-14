@@ -10,3 +10,5 @@ description: 'Crea la nota de una cuenta o prospecto en cuentas/ desde la planti
 4. Llena la nota con eso. `etapa:` = prospecto salvo que se diga otra cosa.
 5. Agrega la cuenta a `index.md` bajo **Cuentas** (crea la sección si no existe) y, si es foco, al **Pipeline** de `Ahora.md`.
 6. Ofrece investigarla ("investiga la empresa X") para completar el contexto.
+
+**Modo estricto** (ver `CLAUDE.md`): pide primero el nombre en clave y usa solo ese. Si la persona da el nombre real, no lo escribas y recuérdale que la tabla de claves la guarda ella fuera del wiki. Contactos solo por rol.
