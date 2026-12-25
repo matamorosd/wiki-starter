@@ -1,4 +1,5 @@
 {
-  "folder": "daily/YYYY/MM",
+  "folder": "daily",
+  "format": "YYYY/MM/YYYY-MM-DD",
   "template": "templates/daily-note"
 }

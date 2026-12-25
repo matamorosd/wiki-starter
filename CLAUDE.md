@@ -8,6 +8,7 @@ Si la línea de arriba dice `pendiente`, antes de hacer cualquier otra cosa haz 
 
 1. ¿Cómo te llamo?
 2. ¿A qué te dedicas y para qué quieres usar este wiki? (trabajo, estudios, emprendimiento, casa y familia, salud y deporte, hobbies…)
+   - **Antes de seguir con la pregunta 3:** si va a usar el wiki para trabajo con clientes, cuentas o ventas, o si pide el pack `bd`, pregúntale si quiere **modo estricto** (ante la duda, sí). Si es estricto, lee la sección *Modo estricto* de `catalogo/bd/claude-md.md`, aplica esas reglas desde ese momento y avísale **antes de la pregunta 4**: "no me des nombres reales de clientes ni de personas; usa nombres en clave y roles". Esto vale aunque el pack todavía no esté activado.
 3. ¿Qué días y horarios **no** trabajas? (para no agendar nada ahí)
 4. ¿Cuáles son los 2 o 3 frentes o proyectos que tienes abiertos ahora?
 5. ¿Usas algún calendario (Google, Outlook, Apple)? ¿Quieres que te lo recuerde cuando aparezca una fecha? ¿Hay alguna herramienta que **no** quieres conectar a Claude (por ejemplo, tu correo)?
@@ -21,7 +22,7 @@ Con las respuestas:
 - Llena `Ahora.md` con su foco y sus fechas.
 - Crea el daily de hoy.
 - Cambia la línea de arriba a `setup: listo (AAAA-MM-DD)`.
-- Si su trabajo calza con un pack de `catalogo/` (ver [[#Catálogo de packs]]), ofrécelo; no lo actives sin que diga que sí.
+- Si su trabajo calza con un pack de `catalogo/` (ver [[#Catálogo de packs]]), ofrécelo; no lo actives sin que diga que sí. Si ya eligió el modo en la entrevista, úsalo y no lo preguntes de nuevo.
 - Termina explicando en 5 líneas cómo usar el wiki día a día (ver [[Método de trabajo del wiki]]).
 
 ## Sobre mí

@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-25 — v1.2.1
+
+- `CLAUDE.md`: la entrevista inicial pregunta por el **modo estricto** antes de pedir los proyectos, para que no entren nombres reales de clientes.
+- `.obsidian/daily-notes.json`: el ícono de daily ahora crea la nota en `daily/AAAA/MM/AAAA-MM-DD.md` (antes creaba una carpeta llamada literalmente `YYYY/MM`).
+
 ## 2026-12-14 — v1.2
 
 - Pack `bd`: **modo estricto** (por defecto) para empresas cuya política de IA prohíbe ingresar información confidencial o datos personales: cuentas con nombre en clave, personas solo por rol, sin conectores, correos escritos por la persona (Claude solo corrige) y sugerencias como opciones. El modo normal queda para cuando la empresa lo permita por escrito.
